@@ -1,3 +1,57 @@
+================================================================================
+PART 1: LICENSE FOR MODIFICATIONS AND ADDITIONS
+第一部分：修改与新增部分许可协议及免责声明
+================================================================================
+
+Copyright (c) 2026 
+
+The following terms apply to all modifications, additions, and derivative works
+created by the contributor(s) above, as well as the compiled/packaged release
+as a whole. The original underlying work remains licensed under the MIT License
+included in Part 2 below.
+
+以下条款适用于上述作者所做的所有修改、新增内容、衍生作品以及整体编译/打包后的发布版本。
+原始基础项目仍遵循下方第二部分所附的 MIT 许可协议。
+
+--- [中文说明] ---
+
+1. 免费分享：本项目的修改与新增部分完全免费分享，允许任何人出于个人学习、研究、
+   娱乐等非商业目的自由使用、修改和二次分发。
+2. 禁止商用与倒卖：严禁将本修改版（包括修改后的源代码、编译产物、整合包或任何衍生版本）
+   用于任何商业用途，严禁任何形式的收费、出售、打包倒卖或变相盈利行为。
+3. 保留声明：二次分发或基于本版本继续修改发布时，必须完整保留本文件中的所有许可声明
+   及原始出处。
+4. 免责声明：本软件按“原样（AS IS）”提供，不附带任何明示或暗示的担保（包括但不限于
+   适销性、特定用途适用性及不侵权担保）。在任何情况下，作者均不对因使用或无法使用本软件
+   而导致的任何直接或间接损失、数据损坏或法律责任承担赔偿义务。使用本软件即表示您自行
+   承担全部风险。
+
+--- [English Version] ---
+
+1. Free for Personal Use: All modifications and additions in this project are
+   shared free of charge. Anyone is permitted to use, study, modify, and
+   redistribute this software for personal, educational, or other non-commercial
+   purposes.
+2. No Commercial Use or Reselling: Any form of commercial use is strictly
+   prohibited. You may not sell, resell, bundle for sale, charge for access, or
+   otherwise monetize this modified version, its compiled binaries, or any
+   derivative works.
+3. Attribution: Any redistribution or derivative work must retain this entire
+   LICENSE file and credit the original source.
+4. Disclaimer: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+
+================================================================================
+PART 2: ORIGINAL WORK LICENSE (MIT License)
+第二部分：原始项目许可协议
+================================================================================
+
 MIT License
 
 Copyright (c) 2022 Jackson Shelton
